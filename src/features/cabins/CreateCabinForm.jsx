@@ -128,7 +128,7 @@ function CreateCabinForm({ cabin = {} , onCloseModal}) {
           accept="image/*"
           type="file"
           {...register("image", {
-            required: "This field is required",
+              required: isEditMode ? false : "This field is required",
           })}
         />
       </FormRow>

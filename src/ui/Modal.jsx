@@ -83,7 +83,6 @@ function Window({ children, name }) {
     <Overlay>
       <StyledModal ref={ref}>
         <Button onClick={close}>
-          {" "}
           <HiXMark />
         </Button>
         <div>{cloneElement(children, { onCloseModal: close })}</div>
